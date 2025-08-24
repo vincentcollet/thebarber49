@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Barber - Salon de Coiffure</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#accueil" class="nav-logo">The Barber</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#a-propos" class="nav-link">À Propos</a></li>
+                <li class="nav-item"><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in">L'ÉLÉGANCE AU MASCULIN</h1>
+                <p class="fade-in">Style, Précision et Savoir-faire au cœur de la ville.</p>
+                <a href="#contact" class="cta-button fade-in">Prendre Rendez-vous</a>
+            </div>
+        </section>
+
+        <section id="services" class="services-section content-section">
+            <h2 class="section-title fade-in">Nos Prestations</h2>
+            <div class="services-grid">
+                <div class="service-item fade-in">
+                    <h3>Coupe Classique</h3>
+                    <p class="service-price">25 €</p>
+                    <p>Une coupe précise qui traverse le temps.</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>Taille de Barbe</h3>
+                    <p class="service-price">15 €</p>
+                    <p>Sculpture et entretien pour une barbe parfaite.</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>Forfait Complet</h3>
+                    <p class="service-price">35 €</p>
+                    <p>Coupe classique et taille de barbe.</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>Soin du Visage</h3>
+                    <p class="service-price">30 €</p>
+                    <p>Un moment de détente pour une peau revitalisée.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-propos" class="about-section content-section">
+            <div class="about-content fade-in">
+                <h2 class="section-title">Notre Histoire</h2>
+                <p>Fondé en 2015, The Barber est plus qu'un simple salon. C'est un lieu de rencontre où la tradition du métier de barbier se mêle à une approche moderne. Nous croyons que chaque client est unique et mérite un service personnalisé de la plus haute qualité.</p>
+            </div>
+            <div class="about-image fade-in">
+                <img src="https://images.unsplash.com/photo-1599335623912-3533a1a095b1?q=80&w=1887" alt="Intérieur du salon de coiffure">
+            </div>
+        </section>
+
+        <section id="galerie" class="gallery-section content-section">
+            <h2 class="section-title fade-in">Notre Savoir-Faire</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1567894340345-a61b34190e92?q=80&w=1887" alt="Coupe de cheveux stylée"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1621605815971-fbc333066013?q=80&w=1887" alt="Taille de barbe précise"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1622288399333-e0d378c3c3a4?q=80&w=1887" alt="Coiffeur au travail"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1536520002442-39764a41e987?q=80&w=1887" alt="Client satisfait"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section content-section">
+            <h2 class="section-title fade-in">Nous Contacter</h2>
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <h3>Infos Pratiques</h3>
+                    <p><strong>Adresse :</strong><br>123 Rue de la Coiffure, 75000 Paris</p>
+                    <p><strong>Téléphone :</strong><br>01 23 45 67 89</p>
+                    <p><strong>Horaires :</strong><br>Mardi - Samedi : 9h - 19h</p>
+                </div>
+                <form class="contact-form fade-in">
+                    <h3>Prendre Rendez-vous</h3>
+                    <input type="text" name="name" placeholder="Votre Nom" required>
+                    <input type="email" name="email" placeholder="Votre Email" required>
+                    <textarea name="message" rows="4" placeholder="Votre message (date souhaitée, prestation...)"></textarea>
+                    <button type="submit" class="cta-button">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 The Barber. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
